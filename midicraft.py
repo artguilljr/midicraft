@@ -1,1 +1,214 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKTWlkaUNyYWZ0IENMSTogQXVkaW8tdG8tTUlESSBjb252ZXJzaW9uIHdpdGggc3RlbSBzZXBhcmF0aW9uLgoKVXNhZ2U6CiAgICBtaWRpY3JhZnQgcHJvY2VzcyA8YXVkaW9fZmlsZT4gW29wdGlvbnNdCiAgICBtaWRpY3JhZnQgZGVtbyAgICAgICAgICAgICAgICAgICAgICAgICMgUnVuIHdpdGggc3ludGhldGljIGRlbW8gYXVkaW8KIiIiCgppbXBvcnQgYXJncGFyc2UKaW1wb3J0IGxvZ2dpbmcKaW1wb3J0IHN5cwpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKCiMgQWRkIHBhcmVudCB0byBwYXRoIGZvciBpbXBvcnRzCnN5cy5wYXRoLmluc2VydCgwLCBzdHIoUGF0aChfX2ZpbGVfXykucGFyZW50KSkKCmZyb20gY29yZS5waXBlbGluZSBpbXBvcnQgTWlkaUNyYWZ0UGlwZWxpbmUKZnJvbSBjb3JlLmV4cG9ydCBpbXBvcnQgZXhwb3J0X3Byb2plY3RfZm9sZGVyLCBleHBvcnRfemlwCgoKZGVmIHNldHVwX2xvZ2dpbmcodmVyYm9zZTogYm9vbCA9IEZhbHNlKToKICAgIGxldmVsID0gbG9nZ2luZy5ERUJVRyBpZiB2ZXJib3NlIGVsc2UgbG9nZ2luZy5JTkZPCiAgICBsb2dnaW5nLmJhc2ljQ29uZmlnKAogICAgICAgIGxldmVsPWxldmVsLAogICAgICAgIGZvcm1hdD0nJShhc2N0aW1lKXMgWyUobGV2ZWxuYW1lKXNdICUobmFtZSlzOiAlKG1lc3NhZ2UpcycsCiAgICAgICAgZGF0ZWZtdD0nJUg6JU06JVMnLAogICAgKQoKCmRlZiBjbWRfcHJvY2VzcyhhcmdzKToKICAgICIiIlByb2Nlc3MgYW4gYXVkaW8gZmlsZSB0aHJvdWdoIHRoZSBmdWxsIHBpcGVsaW5lLiIiIgogICAgYXVkaW9fcGF0aCA9IFBhdGgoYXJncy5hdWRpbykKICAgIGlmIG5vdCBhdWRpb19wYXRoLmV4aXN0cygpOgogICAgICAgIHByaW50KGYiRXJyb3I6IHthdWRpb19wYXRofSBub3QgZm91bmQiKQogICAgICAgIHN5cy5leGl0KDEpCgogICAgb3V0cHV0X2RpciA9IFBhdGgoYXJncy5vdXRwdXQpIGlmIGFyZ3Mub3V0cHV0IGVsc2UgYXVkaW9fcGF0aC5wYXJlbnQgLyBmInthdWRpb19wYXRoLnN0ZW19X21pZGljcmFmdCIKCiAgICBwaXBlbGluZSA9IE1pZGlDcmFmdFBpcGVsaW5lKAogICAgICAgIGRlbXVjc19tb2RlbD1hcmdzLm1vZGVsLAogICAgICAgIGRldmljZT1hcmdzLmRldmljZSwKICAgICAgICBicG09YXJncy5icG0sCiAgICApCgogICAgc2V0dXBfbG9nZ2luZyhhcmdzLnZlcmJvc2UpCiAgICBsb2dnZXIgPSBsb2dnaW5nLmdldExvZ2dlcignbWlkaWNyYWZ0JykKCiAgICBsb2dnZXIuaW5mbyhmIlByb2Nlc3Npbmc6IHthdWRpb19wYXRofSIpCiAgICBsb2dnZXIuaW5mbyhmIk91dHB1dDoge291dHB1dF9kaXJ9IikKCiAgICByZXN1bHRzID0gcGlwZWxpbmUucnVuKAogICAgICAgIGF1ZGlvX3BhdGg9c3RyKGF1ZGlvX3BhdGgpLAogICAgICAgIG91dHB1dF9kaXI9c3RyKG91dHB1dF9kaXIpLAogICAgICAgIHN0ZW1zPWFyZ3Muc3RlbXMsCiAgICAgICAgZXhwb3J0X21pZGk9bm90IGFyZ3Mubm9fbWlkaSwKICAgICAgICBleHBvcnRfY2hvcmRzPW5vdCBhcmdzLm5vX2Nob3JkcywKICAgICAgICBleHBvcnRfc3VtbWFyeT1UcnVlLAogICAgKQoKICAgIGlmICdlcnJvcicgaW4gcmVzdWx0czoKICAgICAgICBwcmludChmIkVycm9yOiB7cmVzdWx0c1snZXJyb3InXX0iKQogICAgICAgIHN5cy5leGl0KDEpCgogICAgIyBFeHBvcnQgcHJvamVjdCBmb2xkZXIKICAgIGV4cG9ydF9wcm9qZWN0X2ZvbGRlcigKICAgICAgICBvdXRwdXRfZGlyPXN0cihvdXRwdXRfZGlyKSwKICAgICAgICBzdGVtX3BhdGhzPXJlc3VsdHMuZ2V0KCdzdGVtX3BhdGhzJywge30pLAogICAgICAgIG1pZGlfcGF0aHM9cmVzdWx0cy5nZXQoJ21pZGlfZmlsZXMnLCB7fSksCiAgICAgICAgY2hvcmRzX3BhdGg9cmVzdWx0cy5nZXQoJ2Nob3Jkc19wYXRoJyksCiAgICAgICAga2V5PXJlc3VsdHMuZ2V0KCdrZXknKSwKICAgICAgICBicG09YXJncy5icG0sCiAgICAgICAgcHJvamVjdF9uYW1lPWF1ZGlvX3BhdGguc3RlbSwKICAgICkKCiAgICAjIE9wdGlvbmFsIHppcAogICAgaWYgYXJncy56aXA6CiAgICAgICAgemlwX3BhdGggPSBvdXRwdXRfZGlyLnBhcmVudCAvIGYie2F1ZGlvX3BhdGguc3RlbX1fbWlkaWNyYWZ0LnppcCIKICAgICAgICBleHBvcnRfemlwKHN0cihvdXRwdXRfZGlyKSwgc3RyKHppcF9wYXRoKSkKICAgICAgICBwcmludChmIlxuUHJvamVjdCB6aXBwZWQ6IHt6aXBfcGF0aH0iKQoKICAgIHByaW50KGYiXG5Eb25lISBPdXRwdXQ6IHtvdXRwdXRfZGlyfSIpCiAgICBwcmludChmIiAgU3RlbXM6IHtsZW4ocmVzdWx0cy5nZXQoJ3N0ZW1fcGF0aHMnLCB7fSkpfSIpCiAgICBwcmludChmIiAgTUlESToge2xlbihyZXN1bHRzLmdldCgnbWlkaV9maWxlcycsIHt9KSl9IikKICAgIGlmIHJlc3VsdHMuZ2V0KCdrZXknKToKICAgICAgICBwcmludChmIiAgS2V5OiB7cmVzdWx0c1sna2V5J119IikKCgpkZWYgY21kX2RlbW8oYXJncyk6CiAgICAiIiJSdW4gYSBkZW1vIHdpdGggc3ludGhldGljIGF1ZGlvLiIiIgogICAgZnJvbSBjb3JlLnBpcGVsaW5lIGltcG9ydCBNaWRpQ3JhZnRQaXBlbGluZQogICAgaW1wb3J0IG51bXB5IGFzIG5wCiAgICBpbXBvcnQgc291bmRmaWxlIGFzIHNmCgogICAgc2V0dXBfbG9nZ2luZyhhcmdzLnZlcmJvc2UpCiAgICBsb2dnZXIgPSBsb2dnaW5nLmdldExvZ2dlcignbWlkaWNyYWZ0JykKCiAgICAjIEdlbmVyYXRlIHN5bnRoZXRpYyBkZW1vIGF1ZGlvIChzaW1wbGUgY2hvcmQgcHJvZ3Jlc3Npb24pCiAgICBzYW1wbGVfcmF0ZSA9IDQ0MTAwCiAgICBkdXJhdGlvbiA9IDEwICAjIHNlY29uZHMKICAgIHQgPSBucC5saW5zcGFjZSgwLCBkdXJhdGlvbiwgaW50KHNhbXBsZV9yYXRlICogZHVyYXRpb24pKQoKICAgICMgQyAtIEcgLSBBbSAtIEYgcHJvZ3Jlc3Npb24KICAgICMgQzogQzQoNjApLCBFNCg2NCksIEc0KDY3KQogICAgIyBHOiBHMyg1NSksIEIzKDU5KSwgRDQoNjIpCiAgICAjIEFtOiBBMyg1NyksIEM0KDYwKSwgRTQoNjQpCiAgICAjIEY6IEYzKDUzKSwgQTMoNTcpLCBDNCg2MCkKCiAgICBhdWRpbyA9IG5wLnplcm9zX2xpa2UodCkKICAgIGNob3JkcyA9IFsKICAgICAgICAoNjAsIDY0LCA2NyksICAjIEMKICAgICAgICAoNTUsIDU5LCA2MiksICAjIEcKICAgICAgICAoNTcsIDYwLCA2NCksICAjIEFtCiAgICAgICAgKDUzLCA1NywgNjApLCAgIyBGCiAgICBdCgogICAgZm9yIGksIChjLCBlLCBnKSBpbiBlbnVtZXJhdGUoY2hvcmRzKToKICAgICAgICBzdGFydCA9IGkgKiAoZHVyYXRpb24gLyBsZW4oY2hvcmRzKSkKICAgICAgICBlbmQgPSAoaSArIDEpICogKGR1cmF0aW9uIC8gbGVuKGNob3JkcykpCiAgICAgICAgbWFzayA9ICh0ID49IHN0YXJ0KSAmICh0IDwgZW5kKQoKICAgICAgICAjIEFkZCBzaW5lIHdhdmVzIGZvciBlYWNoIG5vdGUKICAgICAgICBmcmVxX2MgPSA0NDAgKiAoMiAqKiAoKGMgLSA2OSkgLyAxMikpCiAgICAgICAgZnJlcV9lID0gNDQwICogKDIgKiogKChlIC0gNjkpIC8gMTIpKQogICAgICAgIGZyZXFfZyA9IDQ0MCAqICgyICoqICgoZyAtIDY5KSAvIDEyKSkKCiAgICAgICAgYXVkaW9bbWFza10gKz0gKAogICAgICAgICAgICAwLjE1ICogbnAuc2luKDIgKiBucC5waSAqIGZyZXFfYyAqIHRbbWFza10pICsKICAgICAgICAgICAgMC4xNSAqIG5wLnNpbigyICogbnAucGkgKiBmcmVxX2UgKiB0W21hc2tdKSArCiAgICAgICAgICAgIDAuMTUgKiBucC5zaW4oMiAqIG5wLnBpICogZnJlcV9nICogdFttYXNrXSkKICAgICAgICApCgogICAgIyBOb3JtYWxpemUKICAgIGF1ZGlvID0gYXVkaW8gLyBucC5tYXgobnAuYWJzKGF1ZGlvKSkgKiAwLjkKCiAgICAjIFNhdmUgZGVtbyBhdWRpbwogICAgZGVtb19wYXRoID0gUGF0aChhcmdzLm91dHB1dCkgLyAnZGVtb19pbnB1dC53YXYnCiAgICBkZW1vX3BhdGgucGFyZW50Lm1rZGlyKHBhcmVudHM9VHJ1ZSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIHNmLndyaXRlKHN0cihkZW1vX3BhdGgpLCBhdWRpbywgc2FtcGxlX3JhdGUpCiAgICBsb2dnZXIuaW5mbyhmIkdlbmVyYXRlZCBkZW1vIGF1ZGlvOiB7ZGVtb19wYXRofSIpCgogICAgIyBSdW4gcGlwZWxpbmUKICAgIHBpcGVsaW5lID0gTWlkaUNyYWZ0UGlwZWxpbmUoCiAgICAgICAgZGVtdWNzX21vZGVsPWFyZ3MubW9kZWwsCiAgICAgICAgZGV2aWNlPWFyZ3MuZGV2aWNlLAogICAgICAgIGJwbT0xMjAsCiAgICApCgogICAgcmVzdWx0cyA9IHBpcGVsaW5lLnJ1bigKICAgICAgICBhdWRpb19wYXRoPXN0cihkZW1vX3BhdGgpLAogICAgICAgIG91dHB1dF9kaXI9c3RyKGFyZ3Mub3V0cHV0KSwKICAgICAgICBleHBvcnRfbWlkaT1ub3QgYXJncy5ub19taWRpLAogICAgICAgIGV4cG9ydF9jaG9yZHM9bm90IGFyZ3Mubm9fY2hvcmRzLAogICAgICAgIGV4cG9ydF9zdW1tYXJ5PVRydWUsCiAgICApCgogICAgaWYgJ2Vycm9yJyBpbiByZXN1bHRzOgogICAgICAgIHByaW50KGYiRXJyb3I6IHtyZXN1bHRzWydlcnJvciddfSIpCiAgICAgICAgc3lzLmV4aXQoMSkKCiAgICAjIEV4cG9ydAogICAgZXhwb3J0X3Byb2plY3RfZm9sZGVyKAogICAgICAgIG91dHB1dF9kaXI9c3RyKGFyZ3Mub3V0cHV0KSwKICAgICAgICBzdGVtX3BhdGhzPXJlc3VsdHMuZ2V0KCdzdGVtX3BhdGhzJywge30pLAogICAgICAgIG1pZGlfcGF0aHM9cmVzdWx0cy5nZXQoJ21pZGlfZmlsZXMnLCB7fSksCiAgICAgICAgY2hvcmRzX3BhdGg9cmVzdWx0cy5nZXQoJ2Nob3Jkc19wYXRoJyksCiAgICAgICAga2V5PXJlc3VsdHMuZ2V0KCdrZXknKSwKICAgICAgICBicG09MTIwLAogICAgICAgIHByb2plY3RfbmFtZT0nZGVtbycsCiAgICApCgogICAgcHJpbnQoZiJcbkRlbW8gY29tcGxldGUhIE91dHB1dDoge2FyZ3Mub3V0cHV0fSIpCiAgICBwcmludChmIiAgU3RlbXM6IHtsZW4ocmVzdWx0cy5nZXQoJ3N0ZW1fcGF0aHMnLCB7fSkpfSIpCiAgICBwcmludChmIiAgTUlESToge2xlbihyZXN1bHRzLmdldCgnbWlkaV9maWxlcycsIHt9KSl9IikKICAgIGlmIHJlc3VsdHMuZ2V0KCdrZXknKToKICAgICAgICBwcmludChmIiAgS2V5OiB7cmVzdWx0c1sna2V5J119IikKCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoCiAgICAgICAgcHJvZz0nbWlkaWNyYWZ0JywKICAgICAgICBkZXNjcmlwdGlvbj0nQXVkaW8tdG8tTUlESSBjb252ZXJzaW9uIHdpdGggc3RlbSBzZXBhcmF0aW9uJywKICAgICkKICAgIHN1YnBhcnNlcnMgPSBwYXJzZXIuYWRkX3N1YnBhcnNlcnMoZGVzdD0nY29tbWFuZCcsIGhlbHA9J0NvbW1hbmQnKQoKICAgICMgUHJvY2VzcyBjb21tYW5kCiAgICBwcm9jZXNzX3BhcnNlciA9IHN1YnBhcnNlcnMuYWRkX3BhcnNlcigncHJvY2VzcycsIGhlbHA9J1Byb2Nlc3MgYW4gYXVkaW8gZmlsZScpCiAgICBwcm9jZXNzX3BhcnNlci5hZGRfYXJndW1lbnQoJ2F1ZGlvJywgaGVscD0nSW5wdXQgYXVkaW8gZmlsZScpCiAgICBwcm9jZXNzX3BhcnNlci5hZGRfYXJndW1lbnQoJy1vJywgJy0tb3V0cHV0JywgaGVscD0nT3V0cHV0IGRpcmVjdG9yeScpCiAgICBwcm9jZXNzX3BhcnNlci5hZGRfYXJndW1lbnQoJy1tJywgJy0tbW9kZWwnLCBkZWZhdWx0PSdodGRlbXVjc182cycsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaGVscD0nRGVtdWNzIG1vZGVsIChkZWZhdWx0OiBodGRlbXVjc182cyknKQogICAgcHJvY2Vzc19wYXJzZXIuYWRkX2FyZ3VtZW50KCctZCcsICctLWRldmljZScsIGRlZmF1bHQ9J2F1dG8nLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhlbHA9J0RldmljZTogYXV0bywgY3B1LCBjdWRhJykKICAgIHByb2Nlc3NfcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1icG0nLCB0eXBlPWZsb2F0LCBoZWxwPSdPdmVycmlkZSBCUE0nKQogICAgcHJvY2Vzc19wYXJzZXIuYWRkX2FyZ3VtZW50KCctLXN0ZW1zJywgbmFyZ3M9JysnLCBoZWxwPSdTdGVtcyB0byBwcm9jZXNzJykKICAgIHByb2Nlc3NfcGFyc2VyLmFkZF9hcmd1bWVudCgnLS1uby1taWRpJywgYWN0aW9uPSdzdG9yZV90cnVlJywgaGVscD0nU2tpcCBNSURJIGV4cG9ydCcpCiAgICBwcm9jZXNzX3BhcnNlci5hZGRfYXJndW1lbnQoJy0tbm8tY2hvcmRzJywgYWN0aW9uPSdzdG9yZV90cnVlJywgaGVscD0nU2tpcCBjaG9yZCBhbmFseXNpcycpCiAgICBwcm9jZXNzX3BhcnNlci5hZGRfYXJndW1lbnQoJy0temlwJywgYWN0aW9uPSdzdG9yZV90cnVlJywgaGVscD0nWmlwIG91dHB1dCcpCiAgICBwcm9jZXNzX3BhcnNlci5hZGRfYXJndW1lbnQoJy12JywgJy0tdmVyYm9zZScsIGFjdGlvbj0nc3RvcmVfdHJ1ZScsIGhlbHA9J1ZlcmJvc2Ugb3V0cHV0JykKCiAgICAjIERlbW8gY29tbWFuZAogICAgZGVtb19wYXJzZXIgPSBzdWJwYXJzZXJzLmFkZF9wYXJzZXIoJ2RlbW8nLCBoZWxwPSdSdW4gd2l0aCBzeW50aGV0aWMgZGVtbyBhdWRpbycpCiAgICBkZW1vX3BhcnNlci5hZGRfYXJndW1lbnQoJy1vJywgJy0tb3V0cHV0JywgZGVmYXVsdD0nZGVtb19vdXRwdXQnLCBoZWxwPSdPdXRwdXQgZGlyZWN0b3J5JykKICAgIGRlbW9fcGFyc2VyLmFkZF9hcmd1bWVudCgnLW0nLCAnLS1tb2RlbCcsIGRlZmF1bHQ9J2h0ZGVtdWNzXzZzJywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICBoZWxwPSdEZW11Y3MgbW9kZWwnKQogICAgZGVtb19wYXJzZXIuYWRkX2FyZ3VtZW50KCctZCcsICctLWRldmljZScsIGRlZmF1bHQ9J2F1dG8nLCBoZWxwPSdEZXZpY2UnKQogICAgZGVtb19wYXJzZXIuYWRkX2FyZ3VtZW50KCctLW5vLW1pZGknLCBhY3Rpb249J3N0b3JlX3RydWUnKQogICAgZGVtb19wYXJzZXIuYWRkX2FyZ3VtZW50KCctLW5vLWNob3JkcycsIGFjdGlvbj0nc3RvcmVfdHJ1ZScpCiAgICBkZW1vX3BhcnNlci5hZGRfYXJndW1lbnQoJy12JywgJy0tdmVyYm9zZScsIGFjdGlvbj0nc3RvcmVfdHJ1ZScpCgogICAgYXJncyA9IHBhcnNlci5wYXJzZV9hcmdzKCkKCiAgICBpZiBhcmdzLmNvbW1hbmQgPT0gJ3Byb2Nlc3MnOgogICAgICAgIGNtZF9wcm9jZXNzKGFyZ3MpCiAgICBlbGlmIGFyZ3MuY29tbWFuZCA9PSAnZGVtbyc6CiAgICAgICAgY21kX2RlbW8oYXJncykKICAgIGVsc2U6CiAgICAgICAgcGFyc2VyLnByaW50X2hlbHAoKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""
+Mdicraft CLI: Audio-to-MIDI Conversion with Stem Separation.
+
+Usage:
+    midicraft process <audio_file> [options]
+    midicraft demo                        # Run with synthetic demo audio
+"""
+
+import argparse
+import logging
+import sys
+from pathlib import Path
+
+# Add parent to path for imports
+sys.path.insert(0, str(Path(__file__).parent))
+
+from core.pipeline import MidiCraftPipeline
+from core.export import export_project_folder, export_zip
+
+
+def setup_logging(verbose=False):
+    level = logging.DEBUG if verbose else logging.INFO
+    logging.basicConfig(
+        level=level,
+        format='%(asctime)s [%(levelname)s] %(name)s: %(message)s',
+        datefmt='%H:%M:%S',
+    )
+
+
+def cmd_process(args):
+    """Process an audio file through the full pipeline."""
+    audio_path = Path(args.audio)
+    if not audio_path.exists():
+        print(f"Error: {audio_path} not found")
+        sys.exit(1)
+
+    output_dir = Path(args.output) if args.output else audio_path.parent / f"{audio_path.stem}_midicraft"
+
+    pipeline = MidiCraftPipeline(
+        demucs_model=args.model,
+        device=args.device,
+        bmp=args.bmp,
+    )
+
+    setup_logging(args.verbose)
+    logger = logging.getLogger('midicraft')
+
+    logger.info(f"Processing: {audio_path}")
+    logger.info(f"Output: {output_dir}")
+
+    results = pipeline.run(
+        audio_path=str(audio_path),
+        output_dir=str(output_dir),
+        stems=args.stems,
+        export_midi=not args.no_midi,
+        export_chords=not args.no_chords,
+        export_summary=True,
+    )
+
+    if 'error' in results:
+        print(f"Error: {results['error']}")
+        sys.exit(1)
+
+    # Export project folder
+    export_project_folder(
+        output_dir=str(output_dir),
+        stem_paths=results.get('stem_paths', {}),
+        midi_paths=results.get('midi_files', {}),
+        chords_path=results.get('chords_path'),
+        key=results.get('key'),
+        bmp=args.bmp,
+        project_name=audio_path.stem,
+    )
+
+    # Optional zip
+    if args.zip:
+        zip_path = output_dir.parent / f"{audio_path.stem}_midicraft.zip"
+        export_rip(str(output_dir), str(zip_path))
+        print(f"\nProject zipped: {zip_path}")
+
+    print(f"\nDone! Output: {output_dir}")
+    print(f"  Stems: {len(results.get('stem_paths', {}))}")
+    print(f"  MIDI: {len(results.get('midi_files', {}))}")
+    if results.get('key'):
+        print(f"  Key: {results['key']}")
+
+
+def cmd_demo(args):
+    """Run a demo with synthetic audio."""
+    from core.pipeline import MidiCraftPipeline
+    import numpy as np
+    import soundfile as sf
+
+    setup_logging(args.verbose)
+    logger = logging.getLogger('midicraft')
+
+    # Generate synthetic demo audio (simple chord progression)
+    sample_rate = 44100
+    duration = 10  # seconds
+    t = np.linspace(0, duration, int(sample_rate * duration))
+
+    # C - G - Am - F progression
+    audio = np.zeros_like(t)
+    chords = [
+        (60, 64, 67),   # C
+        (55, 59, 62),   # G
+        (57, 60, 64),   # Am
+        (53, 57, 60),    # F
+    ]
+
+    for i, (c, e, g) in enumerate(chords):
+        start = i * (duration / len(chords))
+        end = (i + 1) * (duration / len(chords))
+        mask = (t >= start) & (t < end)
+
+        # Add sine waves for each note
+        freq_c = 440 * (2 ** ((c - 69) / 12))
+        freq_e = 440 * (2 ** ((e - 69) / 12))
+        freq_g = 440 * (2 ** ((g - 69) / 12))
+
+        audio[mask] += (
+            0.15 * np.sin(2 * np.pi * freq_c * t[mask]) +
+            0.15 * np.sin(2 * np.pi * freq_e * t[mask]) +
+            0.15 * np.sin(2 * np.pi * freq_g * t[mask])
+        )
+
+    # Normalize
+    audio = audio / np.max(np.abs(audio)) * 0.9
+
+    # Save demo audio
+    demo_path = Path(args.output) / 'demo_input.wav'
+    demo_path.parent.mkdir(parents=True, exist_ok=True)
+    sf.write(str(demo_path), audio, sample_rate)
+    logger.info(f"Generated demo audio: {demo_path}")
+
+    # Run pipeline
+    pipeline = MidiCraftPipeline(
+        demucs_model=args.model,
+        device=args.device,
+        bmp=120,
+    )
+
+    results = pipeline.run(
+        audio_path=str(demo_path),
+        output_dir=str(args.output),
+        export_midi=not args.no_midi,
+        export_chords=not args.no_chords,
+        export_summary=True,
+    )
+
+    if 'error' in results:
+        print(f"Error: {results['error']}")
+        sys.exit(1)
+
+    # Export
+    export_project_folder(
+        output_dir=str(args.output),
+        stem_paths=results.get('stem_paths', {}),
+        midi_paths=results.get('midi_files', {}),
+        chords_path=results.get('chords_path'),
+        key=results.get('key'),
+        bmp=120,
+        project_name='demo',
+    )
+
+    print(f"\nDemo complete! Output: {args.output}")
+    print(f"  Stems: {len(results.get('stem_paths', {}))}")
+    print(f"  MIDI: {len(results.get('midi_files', {}))}")
+    if results.get('key'):
+        print(f"  Key: {results['key']}")
+
+
+def main():
+    parser = argparse.ArgumentParser(
+        prog='midicraft',
+        description='Audio-to-MIDI conversion with stem separation',
+    )
+    subparsers = parser.add_subparsers(dest='command', help='Command')
+
+    # Process command
+    process_parser = subparsers.add_parser('process', help='Process an audio file')
+    process_parser.add_argument('audio', help='Input audio file')
+    process_parser.add_argument('-o', '--output', help='Output directory')
+    process_parser.add_argument('-m', '--model', default='htdemucs_6s', help='Demucs model')
+    process_parser.add_argument('-d', '--device', default='auto', help='Device: auto, cpu, cuda')
+    process_parser.add_argument('--bmp', type=float, help='Override BMP')
+    process_parser.add_argument('--stems', nargs='+', help='Stems to process')
+    process_parser.add_argument('--no-midi', action='store_true', help='Skip MIDI export')
+    process_parser.add_argument('--no-chords', action='store_true', help='Skip chord analysis')
+    process_parser.add_argument('-zW, '--zip', action='store_true', help='Zip output')
+    process_parser.add_argument('-v', '--verbose', action='store_true', help='Verbose output')
+
+    # Demo command
+    demo_parser = subparsers.add_parser('demo', help='Run with synthetic demo audio')
+    demo_parser.add_argument('-o', '--output', default='demo_output', help='Output directory')
+    demo_parser.add_argument('-m', '--model', default='htdemucs_6s', help='Demucs model')
+    demo_parser.add_argument('-d', '--device', default='auto', help='Device')
+    demo_parser.add_argument('--no-midi', action='store_true')
+    demo_parser.add_argument('--no-chords', action='store_true')
+    demo_parser.add_argument('-v', '--verbose', action='store_true')
+
+    args = parser.parse_args()
+
+    if args.command == 'process':
+        cmd_process(args)
+    elif args.command == 'demo':
+        cmd_demo(args)
+    else:
+        parser.print_help()
+
+
+if __name__ == '__main__':
+    main()
